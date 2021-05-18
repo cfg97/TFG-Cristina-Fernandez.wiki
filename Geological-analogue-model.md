@@ -4,7 +4,7 @@ A geological simulator is a mechatronic system, which means that it consists of 
 
 * Mechanical part: Constitutes the structure of the modeling table.
 * Electronic part: This part is made up of all those components that allow the control of the modeling table. 
-</div>
+
 ## Contents
 Bill of Materials
 Assembly
