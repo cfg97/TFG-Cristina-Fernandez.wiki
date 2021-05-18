@@ -7,6 +7,7 @@ A geological simulator is a mechatronic system, which means that it consists of 
 ## Printing guidance
 All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 an a 60% infill. It will be necessary to prin all with adhesion and without support. 
 ## Software
+The simulator is controlled by Arduino software. Python and FreeCAD software were used to design the 3D printed parts. 
 ## Contents
 Bill of Materials
 Assembly
