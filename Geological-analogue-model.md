@@ -9,6 +9,9 @@ All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 an
 ## Software
 The simulator is controlled by Arduino software. Python and FreeCAD software were used to design the 3D printed parts. 
 ## Contents
+| 1 | [Bill of Materials](https://github.com/cfg97/TFG-Cristina-Fernandez/wiki/Bill-of-Materials)    |
+
+
 <div>
 Bill of Materials <div>
 Assembly <div>
