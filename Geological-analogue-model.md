@@ -10,5 +10,6 @@ All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 an
 The simulator is controlled by Arduino software. Python and FreeCAD software were used to design the 3D printed parts. 
 ## Contents
 Bill of Materials <div>
-Assembly
+Assembly <div>
+Arduino Programming
 
