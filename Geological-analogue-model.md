@@ -11,5 +11,5 @@ The simulator is controlled by Arduino software. Python and FreeCAD software wer
 ## Contents
 Bill of Materials <div>
 Assembly <div>
-Arduino Programming
+Arduino Programming <div>
 
