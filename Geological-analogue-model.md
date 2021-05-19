@@ -5,7 +5,7 @@ A geological simulator is a mechatronic system, which means that it consists of 
 * Mechanical part: Constitutes the structure of the modeling table.
 * Electronic part: This part is made up of all those components that allow the control of the modeling table. 
 
-![](https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Mesa_modelado_small.png|center)
+![](https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Mesa_modelado_small.png|center|)
 
 ## Printing guidance
 All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 an a 60% infill. It will be necessary to prin all with adhesion and without support. 
