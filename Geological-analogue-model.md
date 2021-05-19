@@ -14,10 +14,3 @@ The simulator is controlled by Arduino software. Python and FreeCAD software wer
 ### [Arduino Programming](https://github.com/cfg97/TFG-Cristina-Fernandez/wiki/Arduino-Programming)
     
 
-
-<div>
-Bill of Materials <div>
-Assembly <div>
-Arduino Programming <div>
-
-
