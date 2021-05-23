@@ -15,7 +15,7 @@ All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 an
 |-----------------|--------------|---------|
 | Y-Axis Holder  |   0.15 mm    |   60%   |
 | Nema Motor Holder |   0.2 mm   |   60%   |
-| Srew Nut Holder  |   0.2 mm    |   60%   |
+| Screw Nut Holder  |   0.2 mm    |   60%   |
 | Bearing Holder (top)  |   0.15 mm    |  60%   |
 | Bearing Holder (bottom)  |   0.15 mm    |  60%   |
 | Limit Switch Holder  |   0.2 mm    |  60%   |
