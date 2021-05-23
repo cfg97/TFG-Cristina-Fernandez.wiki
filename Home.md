@@ -11,7 +11,7 @@ A geological simulator is a mechatronic system, which means that it consists of 
 ## Printing guidance
 All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 and a 60% infill. It will be necessary to print all with adhesion and without support. 
 
-| 3D printed part | Layer Height | Infill  |
+| 3D Printed Part | Layer Height | Infill  |
 |-----------------|--------------|---------|
 | Y-Axis Holder  |   0.15 mm    |   60%   |
 | Nema Motor Holder |   0.2 mm   |   60%   |
