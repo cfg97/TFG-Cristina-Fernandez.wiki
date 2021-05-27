@@ -5,14 +5,16 @@ A geological simulator is a mechatronic system, which means that it consists of 
 * Mechanical part: Constitutes the structure of the modeling table.
 * Electronic part: This part is made up of all those components that allow the control of the modeling table. 
 
-![](https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Simulador_small.PNG)
-![](https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Simulador_tablas_small.PNG)
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Simulador_small.PNG">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Simulador_tablas_small.PNG">
+</p>
 
 ## Printing guidance
 All 3D printed parts are printed with PLA using a layer height of 0.15 or 0.2 and a 60% infill. It will be necessary to print all with adhesion and without support. 
 
 | 3D Printed Part | Layer Height | Infill  |
-|-----------------|--------------|---------|
+|:-----------------:|:--------------:|:---------:|
 | Y-Axis Holder  |   0.15 mm    |   60%   |
 | Nema Motor Holder |   0.2 mm   |   60%   |
 | Screw Nut Holder  |   0.2 mm    |   60%   |
