@@ -16,8 +16,39 @@
 | Bracket Type B (30x30 mm)  |   2 units  |
 | M5x14 mm Screw  |   32 units  |
 | T-nut for slot 8 type B with spring (M5)   |   32 units  |
-| M5 Washer  |   32 units  |
+| Washer 5 mm  |   32 units  |
 
 ### Tools
 * Allen Wrench 4
-## Step B: 
+
+## Step B: Cutout of the lower clamping board 
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaB.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+| Wooden Board (440x310x3 mm) |   1 unit  |
+### Tools
+* Hacksaw
+* Keyhole saw
+* Rasp
+
+## Step C: Placement of the lower wooden board
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaC.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+| Wooden Board (440x310x3 mm) |   1 unit  |
+| M5x16 mm Screw  |   4 units  |
+| T-nut for slot 8 type B with spring (M5)   |   4 units  |
+| Washer 5 mm  |   4 units  |
+### Tools
+* Allen Wrench 4
+* Drill
+
+## Step D: 
