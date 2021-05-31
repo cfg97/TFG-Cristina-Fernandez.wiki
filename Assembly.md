@@ -69,6 +69,7 @@
 | Washer 5 mm  |   10 units  |
 
 ### Tools
+* Allen Wrench 4
 
 ## Step E: Kinematic pairs's assembly
 <p align="center">
@@ -86,6 +87,7 @@
 | M5x25 mm Screw  |   4 units  |
 
 ### Tools
+* Allen Wrench 4
 
 ## Step F: Drive system's assembly
 <p align="center">
@@ -110,6 +112,7 @@
 | Washer 5 mm  |   2 units  |
 
 ### Tools
+* Allen Wrench 4
 
 ## Step G: Movable bridge's assembly
 <p align="center">
@@ -132,6 +135,7 @@
 | Washer 5 mm  |   56 units  |
 
 ### Tools
+* Allen Wrench 4
 
 ## Step H: Assembly of the structure's upper base
 <p align="center">
@@ -151,6 +155,7 @@
 | Washer 5 mm  |   46 units  |
 
 ### Tools
+* Allen Wrench 4
 
 ## Step I: Placement of the upper wooden board
 <p align="center">
@@ -166,3 +171,5 @@
 | Washer 5 mm  |   4 units  |
 
 ### Tools
+* Allen Wrench 4
+* Drill
