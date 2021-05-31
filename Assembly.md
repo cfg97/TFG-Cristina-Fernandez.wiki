@@ -51,4 +51,52 @@
 * Allen Wrench 4
 * Drill
 
-## Step D: 
+## Step D: Aluminum profiles's positioning to give height to the structure
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaD.PNG">
+</p>
+
+## Step E: Kinematic pairs's assembly
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaE.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+
+## Step F: Drive system's assembly
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaF.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+
+## Step G: Movable bridge's assembly
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaG.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+
+## Step H: Assembly of the structure's upper base
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaH.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+
+## Step I: Placement of the upper wooden board
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaI.PNG">
+</p>
+
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
