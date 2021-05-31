@@ -113,6 +113,7 @@
 
 ### Tools
 * Allen Wrench 4
+* Allen Wrench 5
 
 ## Step G: Movable bridge's assembly
 <p align="center">
