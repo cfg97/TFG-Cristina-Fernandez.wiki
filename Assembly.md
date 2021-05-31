@@ -30,6 +30,7 @@
 | Components | Quantity | 
 |-----------------|:--------------:|
 | Wooden Board (440x310x3 mm) |   1 unit  |
+
 ### Tools
 * Hacksaw
 * Keyhole saw
@@ -47,6 +48,7 @@
 | M5x16 mm Screw  |   4 units  |
 | T-nut for slot 8 type B with spring (M5)   |   4 units  |
 | Washer 5 mm  |   4 units  |
+
 ### Tools
 * Allen Wrench 4
 * Drill
@@ -66,6 +68,8 @@
 | T-nut for slot 8 type B with spring (M5)   |   10 units  |
 | Washer 5 mm  |   10 units  |
 
+### Tools
+
 ## Step E: Kinematic pairs's assembly
 <p align="center">
   <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaE.PNG">
@@ -80,6 +84,8 @@
 | T-nut for slot 8 type B with spring (M5)   |   8 units  |
 | M5x14 mm Screw  |   8 units  |
 | M5x25 mm Screw  |   4 units  |
+
+### Tools
 
 ## Step F: Drive system's assembly
 <p align="center">
@@ -103,6 +109,8 @@
 | T-nut for slot 8 type B with spring (M6)   |   4 units  |
 | Washer 5 mm  |   2 units  |
 
+### Tools
+
 ## Step G: Movable bridge's assembly
 <p align="center">
   <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaG.PNG">
@@ -114,14 +122,16 @@
 | Aluminum profile Type B Slot 8 (30x30x800 mm) |   1 unit  |
 | Aluminum profile Type B Slot 8 (30x30x740 mm) |   1 unit  |
 | Aluminum profile Type B Slot 8 (30x30x244 mm) |   2 units  |
-| Aluminum profile Type B Slot 8 (30x30x980 mm) |   2 units  |
-| Aluminum profile Type B Slot 8 (30x30x400 mm) |   2 units  |
+| Aluminum profile Type B Slot 8 (30x60x980 mm) |   2 units  |
+| Aluminum profile Type B Slot 8 (30x60x400 mm) |   2 units  |
 | Bracket Type B (30x60 mm)  |   14 units  |
 | M5x14 mm Screw  |   56 units  |
 | M5x18 mm Screw  |   4 units  |
 | M5x40 mm Screw  |   16 units  |
 | T-nut for slot 8 type B with spring (M5)   |   76 units  |
 | Washer 5 mm  |   56 units  |
+
+### Tools
 
 ## Step H: Assembly of the structure's upper base
 <p align="center">
@@ -131,6 +141,16 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Aluminum profile Type B Slot 8 (30x30x1060 mm) |   4 units  |
+| Aluminum profile Type B Slot 8 (30x30x740 mm) |   2 units  |
+| Aluminum profile Type B Slot 8 (30x30x240 mm) |   1 unit  |
+| Bracket Type B (30x30 mm)  |   7 units  |
+| Bracket Type B (30x60 mm)  |   8 units  |
+| M5x14 mm Screw  |   46 units  |
+| T-nut for slot 8 type B with spring (M5)   |   46 units  |
+| Washer 5 mm  |   46 units  |
+
+### Tools
 
 ## Step I: Placement of the upper wooden board
 <p align="center">
@@ -140,3 +160,9 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Wooden Board (1200x740x3 mm) |   1 unit  |
+| M5x16 mm Screw  |   4 units  |
+| T-nut for slot 8 type B with spring (M5)   |   4 units  |
+| Washer 5 mm  |   4 units  |
+
+### Tools
