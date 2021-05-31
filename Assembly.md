@@ -59,6 +59,12 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Aluminum profile Type B Slot 8 (30x30x90 mm) |   5 units  |
+| Bracket Type B (30x30 mm)  |   5 units  |
+| M5x14 mm Screw  |   8 units  |
+| M5x16 mm Screw  |   2 units  |
+| T-nut for slot 8 type B with spring (M5)   |   10 units  |
+| Washer 5 mm  |   10 units  |
 
 ## Step E: Kinematic pairs's assembly
 <p align="center">
@@ -68,6 +74,12 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Steel shaft Ø20 mm L500 mm |   2 units  |
+| Shaft supports SH20/SK20 |   4 units  |
+| Lineal bearing 20 mm LME20UU |   4 units  |
+| T-nut for slot 8 type B with spring (M5)   |   8 units  |
+| M5x14 mm Screw  |   8 units  |
+| M5x25 mm Screw  |   4 units  |
 
 ## Step F: Drive system's assembly
 <p align="center">
@@ -77,6 +89,19 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Spindle TR12x3 mm |   1 unit  |
+| 90º flange bearing  |   2 units  |
+| Flexible coupling  |   1 unit  |
+| Trapezoidal lead nut for spindle 12x3 R  |   1 units  |
+| M3x14 mm Screw  |   4 units  |
+| M4x25 mm Screw  |   4 units  |
+| M5x12 mm Screw  |   2 units  |
+| M5x20 mm Screw  |   2 units  |
+| M6x12 mm Screw  |   4 units  |
+| Hexagonal Nut M4  |   2 units  |
+| T-nut for slot 8 type B with spring (M5)   |   2 units  |
+| T-nut for slot 8 type B with spring (M6)   |   4 units  |
+| Washer 5 mm  |   2 units  |
 
 ## Step G: Movable bridge's assembly
 <p align="center">
@@ -86,6 +111,17 @@
 ### Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
+| Aluminum profile Type B Slot 8 (30x30x800 mm) |   1 unit  |
+| Aluminum profile Type B Slot 8 (30x30x740 mm) |   1 unit  |
+| Aluminum profile Type B Slot 8 (30x30x244 mm) |   2 units  |
+| Aluminum profile Type B Slot 8 (30x30x980 mm) |   2 units  |
+| Aluminum profile Type B Slot 8 (30x30x400 mm) |   2 units  |
+| Bracket Type B (30x60 mm)  |   14 units  |
+| M5x14 mm Screw  |   56 units  |
+| M5x18 mm Screw  |   4 units  |
+| M5x40 mm Screw  |   16 units  |
+| T-nut for slot 8 type B with spring (M5)   |   76 units  |
+| Washer 5 mm  |   56 units  |
 
 ## Step H: Assembly of the structure's upper base
 <p align="center">
