@@ -56,6 +56,10 @@
   <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaD.PNG">
 </p>
 
+### Parts
+| Components | Quantity | 
+|-----------------|:--------------:|
+
 ## Step E: Kinematic pairs's assembly
 <p align="center">
   <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/EtapaE.PNG">
