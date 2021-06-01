@@ -1,4 +1,4 @@
-# Automatic geological simulator based on free hardware, from CAD parts programmed in Python
+# A parametric open source hardware geological simulator
 
 A geological simulator is a mechatronic system, which means that it consists of a mechanical and an electronic part. 
 
