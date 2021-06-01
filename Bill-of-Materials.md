@@ -1,35 +1,35 @@
 # Parts
 | Components | Quantity | 
 |-----------------|:--------------:|
-| Aluminum profile Type B Slot 8 (30x60x980 mm) |   2 units  |
-| Aluminum profile Type B Slot 8 (30x60x400 mm) |   2 units  |
+| [Aluminum profile 30x60 Type B Slot 8](https://www.motedis.es/shop/Perfil-Ranurado/Perfil-30x60-Tipo-B-ran-8::99999436.html) (980 mm) |   2 units  |
+| Aluminum profile 30x60 Type B Slot 8 (400 mm) |   2 units  |
 |||
-| Aluminum profile Type B Slot 8 (30x30x1060 mm) |   6 units  |
-| Aluminum profile Type B Slot 8 (30x30x800 mm) |   1 unit  |
-| Aluminum profile Type B Slot 8 (30x30x740 mm)  |   5 units   |
-| Aluminum profile Type B Slot 8 (30x30x680 mm)  |   1 unit  |
-| Aluminum profile Type B Slot 8 (30x30x260 mm)  |   1 unit  |
-| Aluminum profile Type B Slot 8 (30x30x244 mm) |   2 units  |
-| Aluminum profile Type B Slot 8 (30x30x240 mm) |   1 unit  |
-| Aluminum profile Type B Slot 8 (30x30x220 mm)  |   1 unit  |
-| Aluminum profile Type B Slot 8 (30x30x90 mm) |   5 units  |
+| [Aluminum profile 30x30 Type B Slot 8](https://www.motedis.es/shop/Perfil-Ranurado/Perfil-30x30-Tipo-B-ran-8::99999432.html) (1060 mm) |   6 units  |
+| Aluminum profile 30x30 Type B Slot 8 (800 mm) |   1 unit  |
+| Aluminum profile 30x30 Type B Slot 8 (740 mm)  |   5 units   |
+| Aluminum profile 30x30 Type B Slot 8 (680 mm)  |   1 unit  |
+| Aluminum profile 30x30 Type B Slot 8 (260 mm)  |   1 unit  |
+| Aluminum profile 30x30 Type B Slot 8 (244 mm) |   2 units  |
+| Aluminum profile 30x30 Type B Slot 8 (240 mm) |   1 unit  |
+| Aluminum profile 30x30 Type B Slot 8 (220 mm)  |   1 unit  |
+| Aluminum profile 30x30 Type B Slot 8 (90 mm) |   5 units  |
 |||
 | Wooden Board (1200x740x3 mm) |   1 unit  |
 | Wooden Board (440x310x3 mm) |   1 unit  |
 |||
-| Steel shaft Ø20 mm L500 mm |   2 units  |
+| [Steel shaft Ø20 mm](https://www.motedis.es/shop/Dinamica/Ejes-de-precision-y-Componentes/Eje-de-precision-20-mm-h6-acero-templado-y-rectificado::999996499.html) L500 mm |   2 units  |
 |||
-| Shaft supports SH20/SK20 |   4 units  |
+| [Shaft supports SH20/SK20](https://www.motedis.es/shop/Dinamica/Ejes-de-precision-y-Componentes/Soportes-para-ejes-SH20-SK20::999991255.html) |   4 units  |
 |||
-| Lineal bearing 20 mm LME20UU |   4 units  |
+| [Lineal bearing 20 mm LME20UU](https://www.motedis.es/shop/Dinamica/Ejes-de-precision-y-Componentes/Cojinete-lineal-20mm-LME20UU::999991278.html) |   4 units  |
 |||
-| Spindle TR12x3 mm |   1 unit  |
+| [Spindle TR12x3 mm](https://www.motedis.es/shop/Dinamica/Husillo-trapezoidal-Accesorios/Husillo-de-rosca-trapezoidal-RPTS-derecha-TR-12x3-L%3D500mm::999994797.html) |   1 unit  |
 |||
-| 90º flange bearing  |   2 units  |
+| [90º flange bearing](https://www.motedis.es/shop/Dinamica/Husillo-trapezoidal-Accesorios/Rodamiento-con-brida-90G-12mm-KP001::999995373.html)  |   2 units  |
 |||
 | Flexible coupling  |   1 unit  |
 |||
-| Trapezoidal lead nut for spindle 12x3 R  |   1 units  |
+| [Trapezoidal lead nut for spindle 12x3 R](https://www.motedis.es/shop/Dinamica/Husillo-trapezoidal-Accesorios/Trapezoidal-plomo-tuerca-12x3-R-bronce-rojo-con-caja-de-aluminio::999993743.html)  |   1 units  |
 |||
 | Hexagonal Nut M4  |   2 units  |
 |||
