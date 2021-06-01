@@ -36,21 +36,21 @@
 | Bracket Type B (30x60 mm)  |   29 units  |
 | Bracket Type B (30x30 mm)  |   14 units  |
 |||
-| M3x14 mm Screw  |   4 units  |
-| M4x25 mm Screw  |   4 units  |
-| M5x12 mm Screw  |   2 units  |
-| M5x14 mm Screw  |   150 units  |
-| M5x16 mm Screw  |   10 units  |
-| M5x18 mm Screw  |   4 units  |
-| M5x20 mm Screw  |   2 units  |
-| M5x25 mm Screw  |   4 units  |
-| M5x40 mm Screw  |   16 units  |
-| M6x12 mm Screw  |   4 units  |
+| M3x14 mm Screw (DIN 912) |   4 units  |
+| M4x25 mm Screw (DIN 912) |   4 units  |
+| M5x12 mm Screw (DIN 912)  |   2 units  |
+| M5x14 mm Screw (DIN 912) |   150 units  |
+| M5x16 mm Screw (DIN 912)  |   10 units  |
+| M5x18 mm Screw (DIN 912)  |   4 units  |
+| M5x20 mm Screw (DIN 912)  |   2 units  |
+| M5x25 mm Screw (DIN 912)  |   4 units  |
+| M5x40 mm Screw (DIN 912) |   16 units  |
+| M6x12 mm Screw (DIN 912) |   4 units  |
 |||
 | T-nut for slot 8 type B with spring (M5)   |   182 units  |
 | T-nut for slot 8 type B with spring (M6)   |   4 units  |
 |||
-| Washer 5 mm  |   154 units  |
+| Washer 5 mm (DIN 125) |   154 units  |
 
 # Tools
 * Allen Wrench 4
