@@ -31,12 +31,12 @@
 |||
 | [Trapezoidal lead nut for spindle 12x3 R](https://www.motedis.es/shop/Dinamica/Husillo-trapezoidal-Accesorios/Trapezoidal-plomo-tuerca-12x3-R-bronce-rojo-con-caja-de-aluminio::999993743.html)  |   1 units  |
 |||
-| Hexagonal Nut M4  |   2 units  |
+| [Hexagonal Nut](https://www.rationalstock.es/catalogo/producto/fijacion/tuercas/tuercas-hexagonales/tuerca-din-934-hexagonal--de-acero-cincado-y-rosca-metrica-/20450500002) M4  |   2 units  |
 |||
 | Bracket Type B (30x60 mm)  |   29 units  |
 | Bracket Type B (30x30 mm)  |   14 units  |
 |||
-| M3x14 mm Screw (DIN 912) |   4 units  |
+| M3x14 mm [Screw (DIN 912)](https://www.rationalstock.es/catalogo/producto/fijacion/tornillos/tornillos-cilindricos-rosca-metrica/tornillo-din-912-de-cabeza-cilindrica-con-hueco-hexagonal--de-acero--8-8--cincado-y-rosca-metrica-/20401000002) |   4 units  |
 | M4x25 mm Screw (DIN 912) |   4 units  |
 | M5x12 mm Screw (DIN 912)  |   2 units  |
 | M5x14 mm Screw (DIN 912) |   150 units  |
@@ -50,7 +50,7 @@
 | T-nut for slot 8 type B with spring (M5)   |   182 units  |
 | T-nut for slot 8 type B with spring (M6)   |   4 units  |
 |||
-| Washer 5 mm (DIN 125) |   154 units  |
+| [Washer (DIN 125)](https://www.rationalstock.es/catalogo/producto/fijacion/arandelas/arandelas-planas/arandela-din-125-1-a-plana--de-acero-cincado-/20500500002) 5 mm |   154 units  |
 
 # Tools
 * Allen Wrench 4
