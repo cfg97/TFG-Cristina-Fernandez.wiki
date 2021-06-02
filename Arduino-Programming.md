@@ -1,1 +1,12 @@
 # Introduction
+The simulator's control has been carried out from a state machine. For this reason, four different states have been declared: 
+<p align="center">
+  <img src="https://github.com/cfg97/TFG-Cristina-Fernandez/blob/main/Images/Small/Esquema_funcionamiento_mesa_modelado.png">
+</p>
+
+* Status 0 (Home): 
+* Status 1 (Menu):
+* Status 2 (Definition of variables):
+* Status 3 (Move movable bridge):
+
+
