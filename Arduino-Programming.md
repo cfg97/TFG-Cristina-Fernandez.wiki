@@ -30,7 +30,78 @@ When the movable bridge is moved, the value of x_eeprom will have to be updated 
 First of all, the LiquidCrystal library must be included in the code.
     <p>`include <LiquidCrystal.h>`
 
+Once the library is included, a variable of the LiquidCrystal class is created with the pins that connect the LCD display to the RAMPS 1.4.
+    <p>`LiquidCrystal data(Rs, Enable, D4, D5, D6, D7) => LiquidCrystal lcd(16, 17, 23, 25, 27, 29)`
 
+Four special characters have been created (empty rhombus, filled rhombus, micro sign and arrow). 
+    
+In order to create characters it is necessary to know the appearance of each character, specified by an array of eight bytes.
+* Empty Rhombus
+    <pre> byte empty[8] =
+    {
+      B00000
+      B00100
+      B01010
+      B10001
+      B10001
+      B01010
+      B00100
+     }
+* Filled Rhombus
+    <pre> byte full[8] =
+    {
+      B00000
+      B00100
+      B01110
+      B11111
+      B11111
+      B01110
+      B00100
+     }
+* Micro Sign
+    <pre> byte micro[8] =
+    {
+      B00000
+      B10001
+      B10001
+      B11011
+      B10101
+      B10000
+      B10000
+     }
+* Arrow
+    <pre> byte arrow[8] =
+    {
+      B00000
+      B00001
+      B00001
+      B00001
+      B01001
+      B11111
+      B01000
+     }
+Once the 8 bits of each character are known, we proceed to create it:
+    <p>`lcd.createChar(num,data)`
+
+    lcd.createChar(0, empty)
+    lcd.createChar(1, full)
+    lcd.createChar(2, micro)
+    lcd.createChar(3, arrow)
+
+To be able to program the rest, it is first necessary to specify the screen dimensions.
+    <p>`lcd.begin(cols,rows) => lcd.begin(20, 4)`
+
+Once sized and whenever you want to write something new on the screen, it will be necessary to erase the LCD screen. 
+    <p>`lcd.clear()`
+
+In case you want to write, you must first place the cursor where you want to start writing.
+    <p>`lcd.setCursor(cols, rows)`
+
+When it comes to writing there are two options:
+1. Write a specific text
+    `lcd.print("text")`
+2. Type one of the characters created above 
+    `lcd.write(byte(num))`
 
 # Arduino Code
 The Arduino code can be found at the following link: 
