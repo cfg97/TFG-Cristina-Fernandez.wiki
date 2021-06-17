@@ -40,48 +40,48 @@ Four special characters have been created (empty rhombus, filled rhombus, micro 
 In order to create characters it is necessary to know the appearance of each character, specified by an array of eight bytes.
 * Empty Rhombus
     <pre> byte empty[8] =
-    {
-      B00000
-      B00100
-      B01010
-      B10001
-      B10001
-      B01010
-      B00100
-     }
+   {
+     B00000
+     B00100
+     B01010
+     B10001
+     B10001
+     B01010
+     B00100
+    }
 * Filled Rhombus
     <pre> byte full[8] =
-    {
-      B00000
-      B00100
-      B01110
-      B11111
-      B11111
-      B01110
-      B00100
-     }
+   {
+     B00000
+     B00100
+     B01110
+     B11111
+     B11111
+     B01110
+     B00100
+    }
 * Micro Sign
     <pre> byte micro[8] =
-    {
-      B00000
-      B10001
-      B10001
-      B11011
-      B10101
-      B10000
-      B10000
-     }
+   {
+     B00000
+     B10001
+     B10001
+     B11011
+     B10101
+     B10000
+     B10000
+    }
 * Arrow
     <pre> byte arrow[8] =
-    {
-      B00000
-      B00001
-      B00001
-      B00001
-      B01001
-      B11111
-      B01000
-     }
+   {
+     B00000
+     B00001
+     B00001
+     B00001
+     B01001
+     B11111
+     B01000
+    }
 Once the 8 bits of each character are known, we proceed to create it:
     <p>`lcd.createChar(num,data)`
 
