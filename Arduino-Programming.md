@@ -27,6 +27,8 @@ When the movable bridge is moved, the value of x_eeprom will have to be updated 
     <p>`EEPROM.put(address, data) => EEPROM.put(DIR_EEP, x_eeprom);`
 
 # LCD display programming
+
+
 First of all, the LiquidCrystal library must be included in the code.
     <p>`include <LiquidCrystal.h>`
 
